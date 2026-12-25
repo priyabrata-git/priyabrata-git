@@ -7,7 +7,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1b2340,100:312e81&height=220&section=header&text=Priyabrata%20Nandi&fontSize=52&fontColor=f5d98b&fontAlignY=38&desc=owl%20post%2C%20delivered%20nightly%20from%20Bankura%20🦉&descSize=17&descAlignY=58&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=900&color=F5D98B&center=true&vCenter=true&width=640&lines=banking-exam+aspirant+%F0%9F%93%9A;builder+of+small%2C+useful+websites+%F0%9F%9B%A0%EF%B8%8F;photographer+%40+Jalsaghar+%F0%9F%93%B8;Hedwig+delivers+the+links+%F0%9F%A6%89;platform+9%C2%BE+%E2%86%92+production)](https://priyabrata.fun/mock-tests-2)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=900&color=F5D98B&center=true&vCenter=true&width=640&lines=builder+of+small%2C+useful+websites+%F0%9F%9B%A0%EF%B8%8F;photographer+%40+Jalsaghar+%F0%9F%93%B8;liquid-glass+UI+enthusiast+%E2%9C%A8;Hedwig+delivers+the+links+%F0%9F%A6%89;platform+9%C2%BE+%E2%86%92+production)](https://priyabrata.fun/mock-tests-2)
 
 [![Website](https://img.shields.io/badge/priyabrata.fun-live-1b2340?style=for-the-badge&logo=vercel&logoColor=f5d98b)](https://priyabrata.fun/mock-tests-2)
 [![Profile views](https://komarev.com/ghpvc/?username=priyabrata-git&style=for-the-badge&color=312e81&label=owl+visits)](https://github.com/priyabrata-git)
@@ -21,10 +21,10 @@
 Dear visitor,
 
 You have reached the roost of **Priyabrata** — a 23-year-old from Bankura,
-West Bengal, preparing for India's banking exams (IBPS, SBI, RRB, RBI) and
-building the study tools he wished existed. Every project below was made
-for a real need: practice that resumes across devices, flashcards that read
-themselves aloud, revision lists for the night before an exam.
+West Bengal, building the small, useful websites he wished existed.
+Every project below was made for a real need: practice that resumes
+across devices, flashcards that read themselves aloud, a map of stays
+nobody else bothered to list.
 
 His owl, **Hedwig** 🦉, keeps the schedule, checks the results and delivers
 the links — usually before dawn.
@@ -32,7 +32,7 @@ the links — usually before dawn.
 ```js
 const priyabrata = {
   location: "Bankura, West Bengal 🏠",
-  currently: ["IBPS · SBI · RRB · RBI prep 📚", "shipping one small fix a night 🌙"],
+  currently: ["building for the web 🛠️", "shipping one small fix a night 🌙"],
   stack: ["JavaScript", "Python", "HTML/CSS", "Apps Script", "Vercel"],
   ui: "liquid glass, dark + day modes, springy motion ✨",
   owl: "Hedwig 🦉 (delivers links, checks results, judges nothing)",
@@ -93,10 +93,10 @@ Google Apps Script backends · Python content pipelines*
 
 ## 🌙 Nightly routine
 
-- 📚 Reasoning puzzles, current affairs, static GK — every day
 - 🛠️ One small improvement to a live site, shipped the same night
-- 🦉 Hedwig delivers: new mock-test links, result alerts, revision sets
-- 🚂 Occasionally: a train to Ranchi, a hall ticket, 75 attempts, no regrets
+- 🎨 Liquid glass, springy motion, dark + day modes — always
+- 🦉 Hedwig delivers: new links, fixes and fresh builds before dawn
+- 📸 Weekends: chasing light with a camera for Jalsaghar
 
 <details>
 <summary>🗺️ <i>Tap to unfold the Marauder's Map…</i></summary>
@@ -108,14 +108,14 @@ Google Apps Script backends · Python content pipelines*
               │                                        │
    ───────────┴───────────  Platform 9¾  ──────────────┴───────────
               │         (mind the gap between                │
-        📚 Mock Tests    prelims and mains)            🃏 Flashcards
+        📚 Mock Tests      idea and production)        🃏 Flashcards
               │                                        │
         🏕️ Stays ────── priyabrata.fun ────── 🗞️ CA Lists
               │                                        │
-        📸 Jalsaghar                          🏦 The bank, eventually
+        📸 Jalsaghar                          🚀 Whatever's next
 ```
 
-*Footprints last seen heading toward the Mains hall. The map never lies.*
+*Footprints last seen heading toward a fresh deploy. The map never lies.*
 
 </details>
 
@@ -131,7 +131,7 @@ Google Apps Script backends · Python content pipelines*
 | `Reparo` | The nightly fix, shipped before the owl sleeps |
 | `Sonorus` | 1,365 flashcards that read themselves aloud |
 | `Portkey` | `priyabrata.fun/t/<code>` — one short link, straight to the test |
-| `Expecto Patronum` | For result day. Silver, hopeful, slightly nervous |
+| `Expecto Patronum` | For deploy day. Silver, hopeful, slightly nervous |
 
 </details>
 
@@ -140,13 +140,13 @@ Google Apps Script backends · Python content pipelines*
 
 <br/>
 
-- 🦁 **+50** — IBPS Clerk Prelims cleared (81.5/100)
-- 🦅 **+50** — SBI Clerk Prelims cleared
-- 🦡 **+30** — 117 mock tests delivered by owl, each with its own short link
-- 🐍 **+20** — 1,365 voice clips generated and shipped
+- 🦁 **+50** — five live projects, each with its own repo and public link
+- 🦅 **+30** — 117 mock tests delivered by owl, each with its own short link
+- 🦡 **+20** — 1,365 voice clips generated and shipped
+- 🐍 **+20** — 211 budget stays mapped across India
 - 🦉 **+10** — for Hedwig, obviously
 
-*The house cup is still being decided. Mains will tell.*
+*The house cup is still being decided. The next build will tell.*
 
 </details>
 
