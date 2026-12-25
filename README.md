@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1b2340,100:312e81&height=220&section=header&text=Priyabrata%20Nandi&fontSize=52&fontColor=f5d98b&fontAlignY=38&desc=owl%20post%2C%20delivered%20nightly%20from%20Bankura%20🦉&descSize=17&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="assets/header.svg" width="100%" alt="Priyabrata Nandi — owl post delivered nightly from Bankura"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=900&color=F5D98B&center=true&vCenter=true&width=640&lines=builder+of+small%2C+useful+websites+%F0%9F%9B%A0%EF%B8%8F;photographer+%40+Jalsaghar+%F0%9F%93%B8;liquid-glass+UI+enthusiast+%E2%9C%A8;Hedwig+delivers+the+links+%F0%9F%A6%89;platform+9%C2%BE+%E2%86%92+production)](https://priyabrata.fun/mock-tests-2)
 
@@ -40,6 +40,8 @@ const priyabrata = {
 };
 ```
 
+<img src="assets/divider.svg" width="100%" alt=""/>
+
 ## 🪶 Delivered by owl — the projects
 
 | Project | What it is | Live |
@@ -49,6 +51,8 @@ const priyabrata = {
 | 🏕️ [Affordable Stays](https://github.com/priyabrata-git/affordable-stays) | Map + feed of 211 lesser-known budget stays across India | [priyabrata.fun/stays](https://priyabrata.fun/stays) |
 | 🗞️ [CA Revision Lists](https://github.com/priyabrata-git/ca-revision-lists) | Month-wise current-affairs lists for last-mile revision | [priyabrata.fun/ca-lists](https://priyabrata.fun/ca-lists) |
 | 📸 [Jalsaghar Portfolio](https://github.com/priyabrata-git/jalsaghar-portfolio) | Photography portfolio | [Playbook](https://www.playbook.com/s/jalsaghar/s) |
+
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🔮 Tools of the trade
 
@@ -68,6 +72,8 @@ Google Apps Script backends · Python content pipelines*
 
 </div>
 
+<img src="assets/divider.svg" width="100%" alt=""/>
+
 ## 📊 The owl's ledger
 
 <div align="center">
@@ -81,6 +87,8 @@ Google Apps Script backends · Python content pipelines*
 
 </div>
 
+<img src="assets/divider.svg" width="100%" alt=""/>
+
 ## 🐍 The basilisk eats my contributions
 
 <div align="center">
@@ -90,6 +98,8 @@ Google Apps Script backends · Python content pipelines*
     <img alt="contribution snake" src="https://raw.githubusercontent.com/priyabrata-git/priyabrata-git/output/github-contribution-grid-snake.svg"/>
   </picture>
 </div>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🌙 Nightly routine
 
@@ -156,6 +166,6 @@ Google Apps Script backends · Python content pipelines*
 
 <!-- easter egg #3: if you read the source, you are exactly the kind of visitor this profile was made for. 🦉 -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:1b2340,100:0f172a&height=120&section=footer&animation=fadeIn" width="100%"/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 </div>
