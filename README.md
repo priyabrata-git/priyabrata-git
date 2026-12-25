@@ -44,7 +44,7 @@ const priyabrata = {
 
 | Project | What it is | Live |
 |---|---|---|
-| 🧩 [Mock Tests](https://github.com/priyabrata-git/mock-tests) | Exam-style reasoning & CA mocks, cross-device attempts, auto revision tests | [priyabrata.fun/mock-tests-2](https://priyabrata.fun/mock-tests-2) |
+| 🧩 [Mock Tests](https://github.com/priyabrata-git/mock-tests) | Reasoning & CA mocks, cross-device attempts, auto revision tests | [priyabrata.fun/mock-tests-2](https://priyabrata.fun/mock-tests-2) |
 | 🃏 [Flashcards](https://github.com/priyabrata-git/flashcards) | 1,300+ GA cards, spoken audio, recap quizzes, progress Wrapped | [priyabrata.fun/schemes](https://priyabrata.fun/schemes) |
 | 🏕️ [Affordable Stays](https://github.com/priyabrata-git/affordable-stays) | Map + feed of 211 lesser-known budget stays across India | [priyabrata.fun/stays](https://priyabrata.fun/stays) |
 | 🗞️ [CA Revision Lists](https://github.com/priyabrata-git/ca-revision-lists) | Month-wise current-affairs lists for last-mile revision | [priyabrata.fun/ca-lists](https://priyabrata.fun/ca-lists) |
