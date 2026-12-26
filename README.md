@@ -48,6 +48,7 @@ const priyabrata = {
 
 | Project | What it is | Live |
 |---|---|---|
+| ✨ [Moments](https://github.com/priyabrata-git/pnhalo) | A full social app — profiles, photo moments, hashtags, search & chat | [pnhalo.netlify.app](https://pnhalo.netlify.app) |
 | 🧩 [Mock Tests](https://github.com/priyabrata-git/mock-tests) | Reasoning & CA mocks, cross-device attempts, auto revision tests | [priyabrata.fun/mock-tests-2](https://priyabrata.fun/mock-tests-2) |
 | 🃏 [Flashcards](https://github.com/priyabrata-git/flashcards) | 1,300+ GA cards, spoken audio, recap quizzes, progress Wrapped | [priyabrata.fun/schemes](https://priyabrata.fun/schemes) |
 | 🏕️ [Affordable Stays](https://github.com/priyabrata-git/affordable-stays) | Map + feed of 211 lesser-known budget stays across India | [priyabrata.fun/stays](https://priyabrata.fun/stays) |
@@ -152,7 +153,7 @@ Google Apps Script backends · Python content pipelines*
 
 <br/>
 
-- 🦁 **+50** — five live projects, each with its own repo and public link
+- 🦁 **+50** — six live projects, each with its own repo and public link
 - 🦅 **+30** — 117 mock tests delivered by owl, each with its own short link
 - 🦡 **+20** — 1,365 voice clips generated and shipped
 - 🐍 **+20** — 211 budget stays mapped across India
