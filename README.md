@@ -10,6 +10,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=900&color=F5D98B&center=true&vCenter=true&width=640&lines=builder+of+small%2C+useful+websites+%F0%9F%9B%A0%EF%B8%8F;photographer+%40+Jalsaghar+%F0%9F%93%B8;liquid-glass+UI+enthusiast+%E2%9C%A8;Hedwig+delivers+the+links+%F0%9F%A6%89;platform+9%C2%BE+%E2%86%92+production)](https://priyabrata.fun/mock-tests-2)
 
 [![Website](https://img.shields.io/badge/priyabrata.fun-live-1b2340?style=for-the-badge&logo=vercel&logoColor=f5d98b)](https://priyabrata.fun/mock-tests-2)
+[![priyabrata.info](https://img.shields.io/badge/priyabrata.info-312e81?style=for-the-badge&logo=vercel&logoColor=f5d98b)](https://priyabrata.info)
+[![jalsagharr.art](https://img.shields.io/badge/jalsagharr.art-1b2340?style=for-the-badge&logo=vercel&logoColor=f5d98b)](https://jalsagharr.art)
 [![Profile views](https://komarev.com/ghpvc/?username=priyabrata-git&style=for-the-badge&color=312e81&label=owl+visits)](https://github.com/priyabrata-git)
 
 </div>
