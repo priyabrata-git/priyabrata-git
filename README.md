@@ -18,6 +18,25 @@
 
 ---
 
+<div align="center">
+
+## 🏕️ Hero product — Offbeat Stays
+
+### [travel.priyabrata.fun](https://travel.priyabrata.fun)
+
+**Map + feed of 254 lesser-known budget stays across India, including govt stays specially in West Bengal.**
+
+135 government & municipal stays · 231 exact photos · tariffs from ₹150 · English + বাংলা · book direct, no OTA
+
+[![Open Offbeat Stays](https://img.shields.io/badge/🌐_Open_Offbeat_Stays-travel.priyabrata.fun-c93e16?style=for-the-badge)](https://travel.priyabrata.fun)
+[![GitHub repo](https://img.shields.io/badge/GitHub-offbeat--stays-1b2340?style=for-the-badge&logo=github)](https://github.com/priyabrata-git/affordable-stays)
+
+<img src="https://travel.priyabrata.fun/og-share.jpg" width="100%" alt="Offbeat Stays — govt-owned stays in West Bengal"/>
+
+</div>
+
+---
+
 ## 📜 The letter
 
 Dear visitor,
@@ -48,10 +67,10 @@ const priyabrata = {
 
 | Project | What it is | Live |
 |---|---|---|
+| 🏕️ [Offbeat Stays](https://github.com/priyabrata-git/affordable-stays) | **Hero product** — Map + feed of 254 lesser-known budget stays across India, including govt stays specially in West Bengal | [travel.priyabrata.fun](https://travel.priyabrata.fun) |
+| 🃏 [Flashcards](https://github.com/priyabrata-git/flashcards) | 1,300+ general-knowledge flashcards with spoken audio, recap quizzes & progress Wrapped — for **Banking, SSC & Railway** exams | [flashcards.priyabrata.fun](https://flashcards.priyabrata.fun) |
 | ✨ [Moments](https://github.com/priyabrata-git/pnhalo) | A full social app — profiles, photo moments, hashtags, search & chat | [pnhalo.netlify.app](https://pnhalo.netlify.app) |
 | 🧩 [Mock Tests](https://github.com/priyabrata-git/mock-tests) | Reasoning & CA mocks, cross-device attempts, auto revision tests | [priyabrata.fun/mock-tests-2](https://priyabrata.fun/mock-tests-2) |
-| 🃏 [Flashcards](https://github.com/priyabrata-git/flashcards) | 1,300+ GA cards, spoken audio, recap quizzes, progress Wrapped | [priyabrata.fun/schemes](https://priyabrata.fun/schemes) |
-| 🏕️ [Affordable Stays](https://github.com/priyabrata-git/affordable-stays) | Map + feed of 211 lesser-known budget stays across India | [priyabrata.fun/stays](https://priyabrata.fun/stays) |
 | 🗞️ [CA Revision Lists](https://github.com/priyabrata-git/ca-revision-lists) | Month-wise current-affairs lists for last-mile revision | [priyabrata.fun/ca-lists](https://priyabrata.fun/ca-lists) |
 | 📸 [Jalsaghar Portfolio](https://github.com/priyabrata-git/jalsaghar-portfolio) | Photography portfolio | [Playbook](https://www.playbook.com/s/jalsaghar/s) |
 
@@ -156,7 +175,7 @@ Google Apps Script backends · Python content pipelines*
 - 🦁 **+50** — six live projects, each with its own repo and public link
 - 🦅 **+30** — 117 mock tests delivered by owl, each with its own short link
 - 🦡 **+20** — 1,365 voice clips generated and shipped
-- 🐍 **+20** — 211 budget stays mapped across India
+- 🐍 **+20** — 254 budget stays mapped across India, govt stays specially in West Bengal
 - 🦉 **+10** — for Hedwig, obviously
 
 *The house cup is still being decided. The next build will tell.*
